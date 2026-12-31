@@ -1,0 +1,382 @@
+
+/* OUTPASS PAGE */
+
+.outpass-page-content {
+  display: block;
+  width: 100%;
+  padding: 25px 30px;
+  min-height: 400px;
+  color: #344256;
+}
+
+/* PAGE HEADING */
+
+.outpass-page-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.outpass-page-heading h2 {
+  color: #142B4A;
+  font-size: 23px;
+  margin: 0 0 7px;
+}
+
+.outpass-page-heading p {
+  color: #718096;
+  font-size: 14px;
+  margin: 0;
+}
+
+/* REFRESH BUTTON */
+
+.outpass-refresh-button {
+  background: #F28C28;
+  color: white;
+  border: none;
+  padding: 11px 18px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.outpass-refresh-button:hover {
+  background: #DF7414;
+}
+
+/* STATISTICS */
+
+.outpass-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  margin: 25px 0;
+}
+
+.outpass-stat-card {
+  background: #FFFFFF;
+  padding: 23px;
+  border-radius: 12px;
+  border: 1px solid #E5EAF0;
+  box-shadow: 0 3px 12px rgba(20, 43, 74, 0.04);
+}
+
+.outpass-stat-card span {
+  color: #718096;
+  font-size: 14px;
+}
+
+.outpass-stat-card h2 {
+  color: #142B4A;
+  font-size: 29px;
+  margin: 12px 0 0;
+}
+
+/* CONTENT CARD */
+
+.outpass-content-card {
+  display: block;
+  width: 100%;
+  background: #FFFFFF;
+  border: 1px solid #E5EAF0;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 3px 12px rgba(20, 43, 74, 0.04);
+}
+
+.outpass-heading h2 {
+  color: #142B4A;
+  margin: 0 0 7px;
+  font-size: 19px;
+}
+
+.outpass-heading p {
+  color: #718096;
+  font-size: 14px;
+  margin: 0;
+}
+
+/* TABS */
+
+.outpass-tabs {
+  display: flex;
+  gap: 10px;
+  border-bottom: 1px solid #E5EAF0;
+  margin: 24px 0;
+  overflow-x: auto;
+}
+
+.outpass-tabs button {
+  background: transparent;
+  border: none;
+  color: #718096;
+  padding: 12px 18px;
+  font-weight: 600;
+  border-bottom: 3px solid transparent;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.outpass-tabs button.active {
+  color: #DF7414;
+  border-bottom-color: #F28C28;
+}
+
+/* RECORD LIST */
+
+.outpass-record-list {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+  width: 100%;
+}
+
+.outpass-record {
+  display: block;
+  width: 100%;
+  background: #FFFFFF;
+  border: 1px solid #E5EAF0;
+  border-radius: 11px;
+  padding: 21px;
+}
+
+.outpass-record-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.outpass-record-header h3 {
+  color: #142B4A;
+  margin: 0 0 6px;
+  font-size: 17px;
+}
+
+.outpass-record-header p {
+  color: #718096;
+  margin: 4px 0;
+  font-size: 13px;
+}
+
+/* STATUS */
+
+.outpass-status {
+  padding: 7px 13px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.outpass-status.pending {
+  color: #A76613;
+  background: #FFF4DD;
+}
+
+.outpass-status.approved {
+  color: #168653;
+  background: #E6F7EF;
+}
+
+.outpass-status.rejected {
+  color: #C03939;
+  background: #FDECEC;
+}
+
+/* DETAILS */
+
+.outpass-details-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 19px;
+  padding: 19px 0;
+  border-top: 1px solid #E5EAF0;
+  border-bottom: 1px solid #E5EAF0;
+}
+
+.outpass-details-grid div {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+}
+
+.outpass-details-grid span {
+  color: #718096;
+  font-size: 12px;
+}
+
+.outpass-details-grid strong {
+  color: #142B4A;
+  font-size: 14px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+/* ACTION BUTTONS */
+
+.outpass-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.outpass-actions button {
+  border: none;
+  border-radius: 7px;
+  padding: 10px 20px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.outpass-reject-button {
+  color: #C03939;
+  background: #FDECEC;
+}
+
+.outpass-approve-button {
+  color: white;
+  background: #F28C28;
+}
+
+.outpass-approve-button:hover {
+  background: #DF7414;
+}
+
+.outpass-actions button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* EMPTY STATE */
+
+.outpass-empty {
+  display: block;
+  width: 100%;
+  padding: 40px 15px;
+  text-align: center;
+  color: #718096;
+  font-size: 14px;
+}
+
+/* SUCCESS AND ERROR */
+
+.outpass-success,
+.outpass-error {
+  padding: 13px 17px;
+  border-radius: 8px;
+  margin: 15px 0;
+  font-size: 14px;
+}
+
+.outpass-success {
+  color: #168653;
+  background: #E6F7EF;
+  border: 1px solid #C8EEDB;
+}
+
+.outpass-error {
+  color: #C03939;
+  background: #FDECEC;
+  border: 1px solid #F5CCCC;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .outpass-page-content {
+    padding: 22px 20px;
+  }
+
+  .outpass-stats {
+    gap: 12px;
+  }
+}
+
+@media (max-width: 650px) {
+  .outpass-page-content {
+    padding: 18px 14px;
+  }
+
+  .outpass-page-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .outpass-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .outpass-content-card {
+    padding: 16px;
+  }
+
+  .outpass-details-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .outpass-record {
+    padding: 15px;
+  }
+
+  .outpass-record-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .outpass-actions {
+    flex-direction: column;
+  }
+
+  .outpass-actions button {
+    width: 100%;
+  }
+}
+
+
+.custom-notification {
+  position: fixed !important;
+  top: 20px !important;
+  right: 20px !important;
+  z-index: 999999 !important;
+
+  width: 380px;
+  max-width: calc(100vw - 30px);
+
+  display: flex !important;
+  align-items: center;
+  gap: 12px;
+
+  padding: 16px 18px;
+  border-radius: 10px;
+
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+  animation: notificationSlide 0.3s ease;
+}
+
+.custom-notification.success {
+  background: #E6F7EF !important;
+  border: 1px solid #A8DFC1;
+  color: #168653 !important;
+}
+
+.custom-notification.error {
+  background: #FDECEC !important;
+  border: 1px solid #F5BBBB;
+  color: #C03939 !important;
+}
+
+@media (max-width: 650px) {
+  .custom-notification {
+    top: 15px !important;
+    right: 15px !important;
+    left: 15px !important;
+    width: auto;
+  }
+}

@@ -1,0 +1,285 @@
+
+/* =====================================
+   STUDENT RECORDS PAGE
+===================================== */
+
+.records-search-section,
+.records-student-section,
+.records-outpass-section {
+  margin-bottom: 28px;
+}
+
+/* SECTION HEADING */
+
+.records-section-heading {
+  margin-bottom: 18px;
+}
+
+.records-section-heading h2 {
+  color: #142B4A;
+  font-size: 19px;
+  margin: 0 0 7px;
+}
+
+.records-section-heading p {
+  color: #8793A3;
+  font-size: 13px;
+  margin: 0;
+}
+
+/* SEARCH CARD */
+
+.records-search-section {
+  background: #FFFFFF;
+  border: 1px solid #E8EDF3;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 3px 12px rgba(20, 43, 74, 0.04);
+}
+
+.records-search-form {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.records-search-form input {
+  flex: 1;
+  min-width: 0;
+  padding: 14px 16px;
+  border: 1px solid #DCE3EC;
+  border-radius: 8px;
+  outline: none;
+  color: #142B4A;
+  font-size: 14px;
+  background: #FFFFFF;
+  transition: 0.2s ease;
+}
+
+.records-search-form input:focus {
+  border-color: #F28C28;
+  box-shadow: 0 0 0 3px rgba(242, 140, 40, 0.12);
+}
+
+.records-search-form input::placeholder {
+  color: #A0AAB8;
+}
+
+.records-search-form button {
+  padding: 14px 24px;
+  background: #F28C28;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+  transition: 0.25s ease;
+}
+
+.records-search-form button:hover {
+  background: #DF7414;
+  transform: translateY(-1px);
+}
+
+.records-search-form button:disabled {
+  background: #AAB3BF;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* ERROR MESSAGE */
+
+.records-error {
+  margin-top: 17px;
+  padding: 13px 16px;
+  background: #FDEAEA;
+  color: #C53030;
+  border-radius: 8px;
+  font-size: 13px;
+  border-left: 4px solid #D33D3D;
+}
+
+/* STUDENT INFORMATION CARD */
+
+.records-student-card {
+  background: #FFFFFF;
+  border: 1px solid #E8EDF3;
+  border-radius: 12px;
+  padding: 26px;
+  box-shadow: 0 3px 12px rgba(20, 43, 74, 0.04);
+  display: grid;
+  grid-template-columns: 65px 1fr;
+  align-items: center;
+  column-gap: 17px;
+  row-gap: 25px;
+}
+
+.records-student-avatar {
+  width: 62px;
+  height: 62px;
+  background: #FFF0E1;
+  color: #DF7414;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.records-student-info h2 {
+  color: #142B4A;
+  font-size: 21px;
+  margin: 0 0 6px;
+}
+
+.records-student-info p {
+  color: #DF7414;
+  font-size: 13px;
+  font-weight: 700;
+  margin: 0;
+  letter-spacing: 0.5px;
+}
+
+/* STUDENT DETAILS GRID */
+
+.records-details-grid {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  padding-top: 22px;
+  border-top: 1px solid #EDF0F4;
+}
+
+.records-detail-item {
+  background: #F7F9FC;
+  border: 1px solid #EDF0F4;
+  border-radius: 9px;
+  padding: 17px;
+}
+
+.records-detail-item span {
+  display: block;
+  color: #8793A3;
+  font-size: 12px;
+  margin-bottom: 9px;
+}
+
+.records-detail-item strong {
+  display: block;
+  color: #142B4A;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+/* OUTPASS CARD */
+
+.records-outpass-card {
+  background: #FFFFFF;
+  border: 1px solid #E8EDF3;
+  border-radius: 12px;
+  padding: 8px 22px;
+  box-shadow: 0 3px 12px rgba(20, 43, 74, 0.04);
+}
+
+.records-outpass-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 20px 0;
+  border-bottom: 1px solid #EDF0F4;
+}
+
+.records-outpass-item:last-child {
+  border-bottom: none;
+}
+
+.records-outpass-item h4 {
+  color: #142B4A;
+  font-size: 15px;
+  margin: 0 0 10px;
+}
+
+.records-outpass-item p {
+  color: #718096;
+  font-size: 12px;
+  margin: 7px 0;
+  line-height: 1.5;
+}
+
+/* APPROVED STATUS */
+
+.records-approved-status {
+  display: inline-block;
+  padding: 7px 13px;
+  border-radius: 20px;
+  background: #E4F7ED;
+  color: #168653;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+}
+
+/* EMPTY STATE */
+
+.records-empty {
+  color: #8793A3;
+  text-align: center;
+  padding: 25px 10px;
+  font-size: 13px;
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 850px) {
+  .records-details-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 700px) {
+  .records-search-section {
+    padding: 19px;
+  }
+
+  .records-search-form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .records-search-form button {
+    width: 100%;
+  }
+
+  .records-student-card {
+    padding: 20px;
+  }
+
+  .records-details-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .records-outpass-card {
+    padding: 8px 15px;
+  }
+
+  .records-outpass-item {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 420px) {
+  .records-student-info h2 {
+    font-size: 17px;
+  }
+
+  .records-detail-item {
+    padding: 14px;
+  }
+}

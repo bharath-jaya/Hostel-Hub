@@ -1,0 +1,62 @@
+/* Shared dashboard look for all four roles */
+:root :is(.warden-sidebar,.admin-sidebar,.student-sidebar){background:var(--navy)}
+:root :is(.sidebar-item,.student-menu-item,.admin-menu-item){display:flex;align-items:center;gap:12px;min-height:44px;border-radius:var(--radius)}
+:root :is(.brand-icon,.student-brand-icon,.admin-brand-icon){background:var(--orange);color:var(--navy);border-radius:var(--radius)}
+:root :is(.sidebar-item,.student-menu-item,.admin-menu-item).active{background:var(--orange)!important;color:var(--navy)!important;font-weight:700}
+:root :is(.stat-card,.management-card,.admin-stat-card,.admin-summary-card,.student-record-card,.student-profile-section,.student-attendance-card,.gate-card){border:1px solid var(--border);border-radius:var(--radius-lg);box-shadow:0 2px 10px rgba(20,43,74,.05)}
+:root :is(.welcome-banner,.student-welcome-banner){border-radius:var(--radius-lg);padding-block:18px;background:var(--navy)}
+:root :is(.stats-section,.management-section,.student-record-card,.student-attendance-section,.student-profile-section){animation:hh-rise 300ms ease-out both}
+:root :is(.stat-card,.management-card):hover{border-color:var(--orange)}
+:root table th{color:var(--navy);font-size:13px;text-align:left}
+:root table tbody tr:hover{background:#FFF9F2}
+:root :is(main input,main select,main textarea){min-height:44px;border-radius:var(--radius);font-size:16px}
+:root main button{min-height:40px;border-radius:var(--radius)}
+:root :is(.student-attendance-button,.hh-scan){background:var(--orange);color:var(--navy);font-weight:700;border:0;min-height:56px;padding:0 24px;font-size:17px}
+.hh-scan{width:100%;display:flex;align-items:center;justify-content:center;gap:10px;margin:16px 0;border-radius:var(--radius)}
+.hh-scan-error{background:#FFF0F0;color:#A52B2B;padding:12px;border-radius:var(--radius)}
+.hh-dialog{border:0;border-radius:var(--radius-lg);padding:24px;width:min(420px,calc(100vw - 32px));box-shadow:var(--shadow);color:var(--text)}
+.hh-dialog[open]{animation:hh-rise 200ms ease-out}
+.hh-dialog::backdrop{background:rgba(20,43,74,.55)}
+.hh-dialog h2{margin:0 0 8px;color:var(--navy);font-size:19px}
+.hh-dialog div{display:flex;justify-content:flex-end;gap:10px;flex-wrap:wrap;margin-top:20px}
+.hh-dialog button{min-height:44px;padding:0 18px;border-radius:var(--radius);border:1px solid var(--border);background:#fff;color:var(--navy)}
+.hh-dialog button[value=yes]{background:var(--orange);border-color:var(--orange);font-weight:700}
+.hh-bottom-nav{display:none}
+@media (max-width:750px){
+ .hh-bottom-nav{display:flex;position:fixed;inset:auto 0 0 0;z-index:90;background:#fff;border-top:1px solid var(--border);padding:4px 4px calc(4px + env(safe-area-inset-bottom))}
+ .hh-bottom-nav button{flex:1;min-width:0;min-height:56px;border:0;background:none;color:var(--muted);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:12px}
+ .hh-bottom-nav button[aria-current]{color:var(--navy);font-weight:700;box-shadow:inset 0 3px var(--orange)}
+ :root :is(.security-main,.student-layout main){padding-bottom:92px}
+}
+:root .purple{background:#E9EEF5!important;color:var(--navy)!important}
+
+/* Toasts */
+.hh-toast{position:fixed;top:calc(16px + env(safe-area-inset-top));right:16px;z-index:1000;display:flex;align-items:center;gap:10px;width:min(380px,calc(100vw - 32px));padding:12px 12px 12px 14px;background:#fff;color:var(--text);border:1px solid var(--border);border-left:5px solid #16865D;border-radius:var(--radius);box-shadow:var(--shadow);animation:hh-slide 220ms ease-out}
+.hh-toast.error{border-left-color:#C03939}
+.hh-toast>svg{flex:none;color:#16865D}.hh-toast.error>svg{color:#C03939}
+.hh-toast span{flex:1;overflow-wrap:anywhere}
+:root .hh-toast button{border:0;background:none;min-width:36px;min-height:36px;display:grid;place-items:center;color:var(--muted)}
+@keyframes hh-slide{from{opacity:0;transform:translateX(24px)}to{opacity:1;transform:none}}
+/* Loading and empty states */
+.hh-skeleton{display:grid;gap:12px;padding:20px 0;width:100%;min-width:220px}
+.hh-skeleton i{height:52px;border-radius:var(--radius);background:linear-gradient(90deg,#E9EEF5 25%,#F6F8FB 50%,#E9EEF5 75%) 0 0/200% 100%;animation:hh-shimmer 1.2s linear infinite}
+@keyframes hh-shimmer{to{background-position:-200% 0}}
+.hh-empty{display:grid;justify-items:center;gap:8px;padding:28px 16px;text-align:center;color:var(--muted);width:100%}
+.hh-empty p{margin:0}
+:root .hh-empty button{background:var(--orange);color:var(--navy);border:0;font-weight:700;padding:0 20px}
+/* Tables */
+:root table{border-collapse:collapse;width:100%}
+:root table th{background:#F0F3F8;padding:12px}
+:root table td{padding:12px;border-bottom:1px solid var(--border);vertical-align:middle}
+/* Collapsible sidebar, desktop only */
+.hh-collapse{display:none}
+@media (min-width:901px){
+ :root :is(.warden-sidebar,.admin-sidebar,.student-sidebar){transition:width var(--speed),padding var(--speed)}
+ :root .hh-collapse{display:grid;place-items:center;align-self:flex-end;background:none;border:0;color:#fff;min-width:40px;min-height:40px;flex:none}
+ :root body.hh-collapsed :is(.warden-sidebar,.admin-sidebar,.student-sidebar){width:76px;padding-inline:10px}
+ body.hh-collapsed :is(.warden-sidebar,.admin-sidebar,.student-sidebar) :is([class*="brand"],[class*="heading"],[class*="footer"],.active-dot){display:none!important}
+ :root body.hh-collapsed :is(.sidebar-item,.student-menu-item,.admin-menu-item){font-size:0;justify-content:center;gap:0;padding-inline:0}
+ body.hh-collapsed .hh-collapse{align-self:center}
+ :root body.hh-collapsed .security-layout .security-sidebar{width:76px;min-width:0;flex-basis:76px;padding-inline:10px}
+}
+:is(.warden-main,.admin-main,.student-main)>section{animation:hh-rise 260ms ease-out both}

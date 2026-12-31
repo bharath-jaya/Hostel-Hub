@@ -1,0 +1,581 @@
+
+/* MAIN CONTENT */
+
+.warden-students-content {
+  padding: 28px;
+  min-height: calc(100vh - 140px);
+}
+
+/* PAGE HEADING */
+
+.warden-students-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 25px;
+}
+
+.warden-students-heading h2 {
+  color: #142B4A;
+  font-size: 24px;
+  margin: 0 0 7px;
+}
+
+.warden-students-heading p {
+  color: #718096;
+  margin: 0;
+  font-size: 14px;
+}
+
+/* HEADER BUTTONS */
+
+.warden-students-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.warden-students-add,
+.warden-students-refresh {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 42px;
+  padding: 11px 19px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+  white-space: nowrap;
+}
+
+.warden-students-add {
+  border: 1px solid #142B4A;
+  background: #142B4A;
+  color: #FFFFFF;
+}
+
+.warden-students-add:hover {
+  background: #203F66;
+  border-color: #203F66;
+  box-shadow: 0 3px 9px rgba(20, 43, 74, 0.15);
+}
+
+.warden-students-refresh {
+  border: 1px solid #F28C28;
+  background: #F28C28;
+  color: #FFFFFF;
+}
+
+.warden-students-refresh:hover {
+  background: #DF7414;
+  border-color: #DF7414;
+}
+
+.warden-students-refresh:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* SUMMARY CARDS */
+
+.warden-students-summary {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.warden-students-summary > div {
+  background: #FFFFFF;
+  padding: 23px;
+  border: 1px solid #E5EAF0;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(20, 43, 74, 0.04);
+  border-left: 4px solid #F28C28;
+}
+
+.warden-students-summary span {
+  color: #718096;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.warden-students-summary h2 {
+  color: #142B4A;
+  font-size: 29px;
+  margin: 10px 0 0;
+}
+
+/* TABLE CARD */
+
+.warden-students-table-card {
+  background: #FFFFFF;
+  border: 1px solid #E5EAF0;
+  border-radius: 13px;
+  padding: 23px;
+  box-shadow: 0 4px 15px rgba(20, 43, 74, 0.04);
+  overflow: hidden;
+}
+
+/* SEARCH TOOLBAR - ORIGINAL DESIGN */
+
+.warden-students-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.warden-students-toolbar h3 {
+  color: #142B4A;
+  font-size: 19px;
+  margin: 0;
+}
+
+.warden-students-toolbar input {
+  width: 350px;
+  max-width: 100%;
+  box-sizing: border-box;
+  padding: 12px 15px;
+  border: 1px solid #DCE3EB;
+  border-radius: 8px;
+  outline: none;
+  color: #142B4A;
+  background: #FFFFFF;
+  font-size: 13px;
+}
+
+.warden-students-toolbar input:focus {
+  border-color: #F28C28;
+  box-shadow: 0 0 0 3px rgba(242, 140, 40, 0.12);
+}
+
+/* STUDENT TABLE - ORIGINAL DESIGN */
+
+.warden-students-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.warden-students-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 750px;
+  text-align: left;
+}
+
+.warden-students-table thead {
+  background: #F5F7FA;
+}
+
+.warden-students-table th {
+  color: #142B4A;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 15px 13px;
+  white-space: nowrap;
+}
+
+.warden-students-table td {
+  color: #536174;
+  font-size: 13px;
+  padding: 16px 13px;
+  border-bottom: 1px solid #EDF0F4;
+}
+
+.warden-students-table tbody tr:hover {
+  background: #FFF9F2;
+}
+
+.warden-students-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.warden-students-table .warden-student-name {
+  color: #142B4A;
+  font-weight: 600;
+}
+
+/* LOADING AND EMPTY */
+
+.warden-students-empty {
+  text-align: center;
+  padding: 55px 15px;
+  color: #718096;
+  font-size: 14px;
+}
+
+.warden-students-error {
+  background: #FFF0F0;
+  color: #DC4545;
+  border: 1px solid #F5CCCC;
+  border-radius: 8px;
+  padding: 13px 16px;
+  margin-bottom: 18px;
+  font-size: 14px;
+}
+
+/* SUCCESS MESSAGE */
+
+.warden-students-success {
+  background: #EAF8EF;
+  color: #21834A;
+  border: 1px solid #BDE5CA;
+  border-radius: 8px;
+  padding: 13px 16px;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+/* ADD STUDENT FORM */
+
+.warden-students-form-card {
+  background: #FFFFFF;
+  border: 1px solid #E5EAF0;
+  border-radius: 13px;
+  padding: 24px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 15px rgba(20, 43, 74, 0.04);
+}
+
+.warden-students-form-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 22px;
+}
+
+.warden-students-form-heading h3 {
+  color: #142B4A;
+  font-size: 19px;
+  margin: 0 0 6px;
+}
+
+.warden-students-form-heading p {
+  color: #718096;
+  font-size: 13px;
+  margin: 0;
+}
+
+.warden-students-close {
+  border: none;
+  background: #F5F7FA;
+  color: #536174;
+  width: 34px;
+  height: 34px;
+  border-radius: 7px;
+  font-size: 23px;
+  cursor: pointer;
+}
+
+.warden-students-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 19px;
+}
+
+.warden-students-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.warden-students-field label {
+  color: #142B4A;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.warden-students-field input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px 14px;
+  border: 1px solid #DCE3EB;
+  border-radius: 8px;
+  outline: none;
+  color: #142B4A;
+  background: #FFFFFF;
+  font-size: 13px;
+}
+
+.warden-students-field input:focus {
+  border-color: #F28C28;
+  box-shadow: 0 0 0 3px rgba(242, 140, 40, 0.12);
+}
+
+/* FORM ACTIONS */
+
+.warden-students-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.warden-students-cancel,
+.warden-students-submit {
+  border: none;
+  padding: 11px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.warden-students-cancel {
+  background: #F1F3F6;
+  color: #536174;
+}
+
+.warden-students-submit {
+  background: #F28C28;
+  color: #FFFFFF;
+}
+
+.warden-students-submit:hover {
+  background: #DF7414;
+}
+
+.warden-students-cancel:disabled,
+.warden-students-submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .warden-students-content {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 650px) {
+  .warden-students-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .warden-students-actions {
+    width: 100%;
+  }
+
+  .warden-students-actions button {
+    flex: 1;
+  }
+
+  .warden-students-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .warden-students-toolbar {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .warden-students-toolbar input {
+    width: 100%;
+  }
+
+  .warden-students-table-card {
+    padding: 15px;
+  }
+
+  .warden-students-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .warden-students-form-card {
+    padding: 17px;
+  }
+
+  .warden-students-form-actions {
+    flex-direction: column-reverse;
+  }
+
+  .warden-students-cancel,
+  .warden-students-submit {
+    width: 100%;
+  }
+}
+
+/* PASSWORD SHOW / HIDE */
+
+.warden-password-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.warden-password-wrapper input {
+  padding-right: 55px;
+}
+
+.warden-password-toggle {
+  position: absolute;
+  right: 12px;
+  border: none;
+  background: transparent;
+  color: #718096;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 5px;
+}
+
+.warden-password-toggle:hover {
+  color: #F28C28;
+}
+
+/* VACATE STUDENT BUTTON */
+.warden-student-vacate {
+  border: 1px solid #F5CCCC;
+  background: #FFF0F0;
+  color: #DC4545;
+  padding: 8px 14px;
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+  white-space: nowrap;
+}
+
+.warden-student-vacate:hover {
+  background: #DC4545;
+  color: #FFFFFF;
+}
+
+.warden-student-vacate:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* STUDENT ROW ACTIONS */
+.warden-student-row-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+}
+
+/* EDIT BUTTON */
+.warden-student-edit {
+  border: 1px solid #DCE3EB;
+  background: #F5F7FA;
+  color: #142B4A;
+  padding: 8px 14px;
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.warden-student-edit:hover {
+  background: #142B4A;
+  color: #FFFFFF;
+}
+
+.warden-student-edit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* CUSTOM SUCCESS / ERROR NOTIFICATIONS */
+
+.warden-students-notification {
+  position: fixed !important;
+  top: 20px !important;
+  right: 25px !important;
+  z-index: 999999 !important;
+
+  width: max-content;
+  max-width: min(420px, calc(100vw - 30px));
+
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  padding: 15px 18px;
+  border-radius: 10px;
+
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.18);
+  animation: wardenStudentToastIn 0.3s ease;
+}
+
+.warden-students-notification.success {
+  background: #16834a;
+}
+
+.warden-students-notification.error {
+  background: #d93636;
+}
+
+.warden-students-notification-icon {
+  width: 25px;
+  height: 25px;
+  min-width: 25px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 2px solid rgba(255, 255, 255, 0.8);
+  border-radius: 50%;
+
+  font-size: 15px;
+}
+
+.warden-students-notification-message {
+  flex: 1;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.warden-students-notification-close {
+  border: none;
+  background: transparent;
+  color: #ffffff;
+
+  font-size: 23px;
+  cursor: pointer;
+  padding: 0 2px;
+  line-height: 1;
+}
+
+@keyframes wardenStudentToastIn {
+  from {
+    opacity: 0;
+    transform: translateX(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .warden-students-notification {
+    top: 12px !important;
+    right: 12px !important;
+    left: 12px !important;
+
+    width: auto;
+    max-width: none;
+
+    padding: 13px 14px;
+    font-size: 13px;
+  }
+}

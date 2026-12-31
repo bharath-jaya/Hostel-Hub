@@ -1,0 +1,132 @@
+/* Layout tidy-up for HostelHub. Colours and design are unchanged. */
+
+/* 1. One heading per page: the layout header already shows the title */
+:is(.admin-main, .warden-main) :is(.admin-page-heading, .warden-students-heading,
+  .attendance-heading, .outpass-page-heading, .leaves-heading,
+  .warden-pw-heading, .history-heading) > div:first-child {
+  display: none;
+}
+
+/* 5. Refresh and action buttons always in the same place */
+:is(.admin-main, .warden-main) :is(.admin-page-heading, .warden-students-heading,
+  .attendance-heading, .outpass-page-heading, .leaves-heading,
+  .warden-pw-heading, .history-heading) {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+@media (max-width: 750px) {
+  :is(.admin-main, .warden-main) :is(.admin-page-heading, .warden-students-heading,
+    .attendance-heading, .outpass-page-heading, .leaves-heading,
+    .warden-pw-heading, .history-heading) {
+    justify-content: flex-start;
+  }
+
+  /* 2. Two count cards in each row */
+  :is(.admin-main, .warden-main) :is(.admin-stats-grid, .admin-summary-grid,
+    .stats-grid, .warden-students-summary, .attendance-summary,
+    .outpass-stats, .leaves-summary, .warden-pw-summary, .history-summary),
+  .warden-main .management-grid:not(:has(.security-movement-card)) {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  :is(.admin-main, .warden-main) :is(.admin-stat-card, .admin-summary-card,
+    .stat-card, .management-card:not(.security-movement-card),
+    .warden-students-summary > div, .attendance-stat, .outpass-stat-card,
+    .leave-stat, .warden-pw-stat, .history-summary-card) {
+    min-width: 0;
+    padding: 12px;
+    gap: 8px;
+  }
+
+  /* Give the content the full phone width */
+  .warden-main :is(.warden-students-content, .attendance-content,
+    .outpass-page-content, .leaves-content, .warden-pw-content,
+    .history-content-card) {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .warden-main .history-content-card {
+    padding: 0;
+    border: 0;
+    background: transparent;
+    box-shadow: none;
+  }
+
+  /* 3. Each table row becomes a card, so buttons are never hidden */
+  table[data-cards],
+  table[data-cards] tbody,
+  table[data-cards] tr,
+  table[data-cards] td {
+    display: block;
+    width: 100%;
+    min-width: 0 !important;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  table[data-cards] thead {
+    display: none;
+  }
+
+  table[data-cards] tr {
+    border: 1px solid #E5EAF0;
+    border-radius: 10px;
+    background: #fff;
+    padding: 6px 12px;
+    margin-bottom: 10px;
+  }
+
+  table[data-cards] td {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 4px 12px;
+    padding: 6px 0;
+    border: 0;
+    text-align: right;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  table[data-cards] td::before {
+    content: attr(data-label);
+    font-size: 13px;
+    font-weight: 600;
+    color: #5F6F85;
+    text-align: left;
+  }
+
+  table[data-cards] td > :only-child {
+    margin-left: auto;
+  }
+}
+
+/* Laptop: fit the wide Leaves table so Approve and Reject stay visible */
+@media (min-width: 751px) {
+  .warden-main .leaves-table {
+    min-width: 0;
+  }
+
+  .warden-main .leaves-table :is(th, td) {
+    padding-left: 6px;
+    padding-right: 6px;
+    white-space: normal;
+  }
+
+  .warden-main .leaves-table td button {
+    margin: 2px 0;
+  }
+}
+
+/* Username in the side menu was dark on a dark background */
+.warden-sidebar .sidebar-user h4 {
+  color: #fff;
+}
